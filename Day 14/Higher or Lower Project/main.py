@@ -17,3 +17,10 @@ def check_answer(user_guess, a_followers, b_followers):
         return user_guess == "a"
     else:
         return user_guess == "b"
+
+print(logo)
+score = 0
+game_should_continue = True
+# Generate a random account from the game data
+account_b = random.choice(data)
+

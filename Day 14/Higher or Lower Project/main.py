@@ -24,3 +24,11 @@ game_should_continue = True
 # Generate a random account from the game data
 account_b = random.choice(data)
 
+while game_should_continue:
+
+    # Making account at position B become the next account at position A.
+    account_a = account_b
+    account_b = random.choice(data)
+
+    if account_a == account_b:
+        account_b = random.choice(data)

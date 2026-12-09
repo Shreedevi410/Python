@@ -16,3 +16,9 @@ class User:
 
 user_1 = User("001","Joe")
 user_2 = User("002","leo")
+
+user_1.follow(user_2)
+print(user_1.following)
+print(user_1.followers)
+print(user_2.followers)
+print(user_2.following)

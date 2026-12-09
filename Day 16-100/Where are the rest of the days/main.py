@@ -9,4 +9,10 @@ class User:
         self.following = 0;
         self.followers = 0;
 
-    def
+    def follow(self,user):
+        user.following += 1;
+        self.followers += 1;
+
+
+user_1 = User("001","Joe")
+user_2 = User("002","leo")
